@@ -72,10 +72,10 @@ const musicBtn = document.getElementById("music-btn");
   });
 
   const messages = [
-    "Sinh nhật dui dẻ nha nhi, quý lắm mới chúc á nha nhi! 💝🎂.",
-    "Mong sao tuổi mới nhi sẽ mang đến thật nhiều hạnh phúc và sức khỏe dồi dào! 🎉✨.",
-    "Chúc sao cho nhi luôn thành công nữa nè, làm gì cũng thuận lợi 🥰🍀.",
-    "Thêm một tuổi mới, chúc sao cho nhi luôn dui dẻ bên bạn bè, gia đình và người nhi luôn yêu thương 🤗💞.",
+    "Sinh nhật dui dẻ nha Nhi cute phô mai que =)), quý lắm mới chúc á nha nhi! 💝🎂.",
+    "Mong sao tuổi mới Nhi sẽ mang đến thật nhiều hạnh phúc và sức khỏe dồi dào! 🎉✨.",
+    "Chúc sao cho Nhi luôn thành công nữa nè, làm gì cũng thuận lợi 🥰🍀.",
+    "Thêm một tuổi mới, chúc sao cho Nhi luôn dui dẻ bên bạn bè, gia đình và người Nhi luôn yêu thương 🤗💞.",
     "Hãy tận hưởng ngày đặc biệt này với thật nhiều niềm vui và tiếng cười nhé! ❤️🎈"
   ];
   const typingTextElem = document.getElementById("typing-text");
